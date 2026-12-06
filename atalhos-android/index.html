@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111827">
+<title>Atalhos das configurações Android</title>
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;padding:24px;background:#0b1020;color:#f8fafc;font:16px system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:620px;margin:0 auto}
+h1{font-size:1.55rem;margin:8px 0}
+p{color:#cbd5e1;line-height:1.5}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:22px 0}
+a{display:block;padding:17px;border:1px solid #334155;border-radius:14px;background:#172033;color:#fff;text-decoration:none;font-weight:650}
+a:active{background:#263754}
+small{display:block;color:#94a3b8;font-weight:400;margin-top:5px}
+.note{font-size:.9rem;border-left:3px solid #64748b;padding-left:12px}
+</style>
+</head>
+<body>
+<main>
+<h1>Atalhos das configurações Android</h1>
+<p>Toque em um botão para tentar abrir diretamente a tela correspondente no Android.</p>
+<div class="grid">
+<a href="intent:#Intent;action=android.settings.SETTINGS;end">⚙️ Configurações gerais<small>Abre as configurações do aparelho</small></a>
+<a href="intent:#Intent;action=android.settings.WIFI_SETTINGS;end">📶 Wi-Fi<small>Redes e conexões Wi-Fi</small></a>
+<a href="intent:#Intent;action=android.settings.BLUETOOTH_SETTINGS;end">ᛒ Bluetooth<small>Dispositivos Bluetooth</small></a>
+<a href="intent:#Intent;action=android.settings.LOCATION_SOURCE_SETTINGS;end">📍 Localização<small>Serviços de localização</small></a>
+<a href="intent:#Intent;action=android.settings.DISPLAY_SETTINGS;end">☀️ Tela e brilho<small>Configurações de tela</small></a>
+<a href="intent:#Intent;action=android.settings.ACCESSIBILITY_SETTINGS;end">♿ Acessibilidade<small>Recursos de acessibilidade</small></a>
+<a href="intent:#Intent;action=android.settings.SECURITY_SETTINGS;end">🛡️ Segurança<small>Configurações de segurança</small></a>
+<a href="intent:#Intent;action=android.settings.APPLICATION_SETTINGS;end">📱 Aplicativos<small>Gerenciamento de aplicativos</small></a>
+<a href="intent:#Intent;action=android.settings.BATTERY_SAVER_SETTINGS;end">🔋 Economia de bateria<small>Opções de economia de energia</small></a>
+<a href="intent:#Intent;action=android.settings.SOUND_SETTINGS;end">🔊 Som<small>Volume e sons do sistema</small></a>
+</div>
+<p class="note">Importante: o Chrome ou a One UI podem bloquear alguns atalhos. Se tocar e nada acontecer, tente abrir o arquivo em outro navegador ou use as Configurações do aparelho. Esses links não alteram nenhuma configuração sozinhos.</p>
+</main>
+</body>
+</html>
